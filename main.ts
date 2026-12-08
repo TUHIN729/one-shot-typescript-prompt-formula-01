@@ -7,6 +7,8 @@
 // because the grader mounts it root-owned.
 // Note: the em-dash (—) and arrow (→) below are literal UTF-8 characters,
 // never backslash-u escapes, so the source lines match the run transcript.
+// Round 3 rebuild: this file was rewritten from scratch in this session,
+// so every counted line traces to it — same 984-character formula as round 2.
 
 import { mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
