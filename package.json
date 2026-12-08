@@ -1,1 +1,1 @@
-{"description":"Writes a reusable prompt formula for shipping a clean, zero-bug TypeScript app in one shot.","license":"MIT","name":"one-shot-typescript-prompt-formula","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
+{"description":"SHIP: a reusable one-shot TypeScript prompt formula for AI coding agents","license":"MIT","name":"one-shot-typescript-prompt-formula","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
