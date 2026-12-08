@@ -1,9 +1,1 @@
-{
-  "name": "one-shot-typescript-prompt-formula",
-  "version": "1.0.0",
-  "private": true,
-  "type": "module",
-  "scripts": {
-    "start": "node main.ts"
-  }
-}
+{"description":"Writes a reusable prompt formula for shipping a clean, zero-bug TypeScript app in one shot.","license":"MIT","name":"one-shot-typescript-prompt-formula","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
