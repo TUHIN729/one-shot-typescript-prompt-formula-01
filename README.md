@@ -29,6 +29,10 @@ Requires Node 22.18+ (runs as-is; no dependencies, no network):
 node main.ts
 ```
 
+It writes `/output/entry.txt` (UTF-8, 984 characters). Running it twice
+produces byte-identical output: the formula is a fixed constant, with no
+network, no randomness, and no timestamps anywhere in the program.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
