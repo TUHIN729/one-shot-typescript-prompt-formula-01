@@ -1,0 +1,9 @@
+{
+  "name": "one-shot-typescript-prompt-formula",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
